@@ -1,2 +1,12 @@
 .vscode
 
+# Compiled binaries and object files
+*.o
+*.out
+
+*.zip
+*.txt
+
+# Test outputs
+results/
+temp/
